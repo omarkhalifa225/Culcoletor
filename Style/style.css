@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: transparent;
+  border-radius: 5px;
+}
+body {
+  background: #181616;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+main {
+  position: relative;
+  text-align: center;
+  width: 400px;
+  height: 380px;
+  top: 250px;
+  left: 38%;
+  box-shadow: 0px 0px 13px #686868;
+  border-radius: 10px;
+}
+.head .Result {
+  position: relative;
+  width: 400px;
+  height: 90px;
+  top: 1px;
+  padding-left: 10px;
+  color: #bebcbc;
+  background: #000;
+  border-radius: 10px;
+  font-size: 30px;
+}
+.Result:focus {
+  outline: none;
+}
+aside {
+  position: relative;
+  top: 80px;
+  left: 30%;
+}
+.calcu {
+  position: absolute;
+  width: 65px;
+  height: 50px;
+  color: #ffffffd7;
+  background: #686868;
+  cursor: pointer;
+}
+.calcu:active {
+  animation: pluse 0.3s;
+  background: #6868689c;
+}
+.pluse {
+  bottom: 18px;
+  margin-left: 6px;
+  font-size: 26px;
+}
+.minas {
+  bottom: 18px;
+  left: 130px;
+  font-size: 23px;
+}
+.divide {
+  right: 32%;
+  font-size: 25px;
+}
+.multi {
+  right: 51.1%;
+  font-size: 25px;
+}
+.pract1 {
+  top: 68px;
+  left: 33%;
+  font-weight: 800;
+  font-size: 19px;
+}
+.pract2 {
+  top: 68px;
+  left: 52%;
+  font-weight: 800;
+  font-size: 19px;
+}
+.cal {
+  position: absolute;
+  width: 65px;
+  height: 50px;
+  top: 133px;
+  left: 52%;
+  font-size: 19px;
+  color: #fff;
+  background: rgba(1, 192, 255, 0.808);
+  cursor: pointer;
+}
+.cal:active {
+  animation: pluse 0.3s;
+  background: #6868689c;
+}
+.backspace {
+  top: 133px;
+  left: 33%;
+  font-size: 19px;
+}
+.number {
+  position: absolute;
+  width: 65px;
+  height: 50px;
+  color: #ffffffd7;
+  background: #686868;
+  border-radius: 5px;
+  font-size: 19px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.number:active {
+  animation: pluse 0.3s;
+  background: #6868689c;
+}
+@keyframes pluse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.one,
+.for,
+.sevin,
+.zero {
+  left: 16px;
+}
+.one,
+.tow,
+.thre {
+  top: 103px;
+}
+.tow {
+  right: 60.1%;
+}
+.thre {
+  right: 41%;
+}
+.for,
+.five,
+.six {
+  top: 170px;
+}
+.five {
+  left: 95px;
+}
+.six {
+  left: 43%;
+}
+.sevin,
+.eat,
+.nain {
+  top: 63%;
+}
+.eat {
+  left: 95px;
+}
+.nain {
+  left: 43%;
+}
+.zero,
+.point {
+  top: 80%;
+}
+.point {
+  left: 23.5%;
+}
+.equal {
+  position: absolute;
+  width: 78px;
+  height: 50px;
+  top: 134px;
+  left: 11.5%;
+  color: #fff;
+  background: rgba(245, 0, 0, 0.726);
+  border-radius: 5px;
+  font-size: 22px;
+  cursor: pointer;
+}
+.equal:active {
+  animation: pluse 0.3s;
+  background: rgba(245, 0, 0, 0.514);
+}
